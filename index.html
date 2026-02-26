@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tây Ngữ Tâm Pháp - Võ Lâm Bí Tịch</title>
+    
+    <!-- Thẻ Meta giúp hiển thị đẹp khi chia sẻ link qua Zalo, Facebook, LinkedIn -->
+    <meta name="description" content="Bảng vàng chiến tích Tây Ngữ Tâm Pháp của cao thủ IELTS 8.5">
+    <meta property="og:title" content="Tây Ngữ Tâm Pháp - CV Võ Lâm Bí Tịch">
+    <meta property="og:description" content="Chiêm ngưỡng bảng vàng chiến tích và tuyệt kỹ truyền thụ Tiếng Anh của cao thủ xuất sắc trường ĐH Ngoại Ngữ.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1515626786650-362243d6cdd1?q=80&w=1200&auto=format&fit=crop">
+    <meta property="og:type" content="website">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'paper': '#f4ebd8',
+                        'paper-dark': '#e3d5b8',
+                        'ink': '#2c2825',
+                        'seal': '#b91c1c'
+                    },
+                    fontFamily: {
+                        'serif': ['Lora', 'serif'],
+                        'title': ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #1a1a1a;
+            background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+        }
+        
+        .scroll-container {
+            background-color: #f4ebd8;
+            background-image: 
+                linear-gradient(90deg, transparent 0%, transparent 95%, rgba(0,0,0,0.05) 100%),
+                url('https://www.transparenttextures.com/patterns/rice-paper.png');
+            box-shadow: 
+                0 0 20px rgba(0,0,0,0.5),
+                inset 0 0 50px rgba(139, 69, 19, 0.2);
+            position: relative;
+        }
+
+        /* Ống cuộn ở trên và dưới */
+        .scroll-container::before, .scroll-container::after {
+            content: '';
+            position: absolute;
+            left: -2%;
+            right: -2%;
+            height: 25px;
+            background: linear-gradient(to bottom, #4a3728 0%, #2e2218 50%, #4a3728 100%);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.4);
+            z-index: 10;
+        }
+        .scroll-container::before { top: -12px; }
+        .scroll-container::after { bottom: -12px; }
+
+        .seal-stamp {
+            border: 3px solid #b91c1c;
+            color: #b91c1c;
+            padding: 4px 10px;
+            border-radius: 4px;
+            display: inline-block;
+            font-weight: bold;
+            font-family: 'Playfair Display', serif;
+            transform: rotate(-5deg);
+            opacity: 0.85;
+            text-transform: uppercase;
+            box-shadow: inset 0 0 2px #b91c1c;
+            letter-spacing: 2px;
+        }
+
+        .seal-stamp.large {
+            font-size: 1.5rem;
+            border-width: 4px;
+            transform: rotate(-10deg);
+        }
+
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Hiệu ứng mực lan */
+        .ink-text {
+            color: transparent;
+            background: linear-gradient(180deg, #111 0%, #2c2825 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            text-shadow: 0px 0px 1px rgba(0,0,0,0.2);
+        }
+
+        .divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #8b4513, transparent);
+            margin: 2rem 0;
+            opacity: 0.3;
+        }
+    </style>
+</head>
+<body class="font-serif text-ink antialiased flex flex-col items-center min-h-screen py-10 px-4">
+
+    <!-- Cửa Ải Mở Đầu -->
+    <div id="gate" class="flex flex-col items-center justify-center min-h-[80vh] text-center w-full max-w-md transition-all duration-1000">
+        <i class="fa-solid fa-yin-yang text-6xl text-paper mb-6 animate-spin-slow" style="animation: spin 10s linear infinite;"></i>
+        <h1 class="font-title text-4xl md:text-5xl text-paper font-bold tracking-widest mb-4">TÂY NGỮ<br>TÂM PHÁP</h1>
+        <p class="text-paper-dark italic mb-10 text-lg">Giang hồ hiểm ác, hành trang không thể thiếu Võ công ngoại ngữ...</p>
+        
+        <button onclick="openManual()" class="group relative px-8 py-3 font-title font-bold text-xl text-ink bg-paper rounded hover:bg-white transition-all duration-300 overflow-hidden shadow-[0_0_15px_rgba(244,235,216,0.4)]">
+            <span class="relative z-10 flex items-center gap-2">
+                <i class="fa-solid fa-scroll"></i> KHAI MỞ BÍ TỊCH
+            </span>
+            <div class="absolute inset-0 bg-seal w-0 group-hover:w-full transition-all duration-500 ease-out z-0 opacity-20"></div>
+        </button>
+    </div>
+
+    <!-- Nội dung Bí kíp -->
+    <div id="manual" class="scroll-container w-full max-w-3xl hidden mx-auto pt-16 pb-16 px-6 md:px-16 mt-4">
+        
+        <!-- Header Bí Kíp -->
+        <div class="text-center relative mb-12">
+            <div class="absolute top-0 right-0 md:-right-8">
+                <div class="seal-stamp large">Tuyệt Phẩm</div>
+            </div>
+            <p class="text-seal font-title tracking-[0.3em] uppercase text-sm font-bold mb-2">Truyền thụ võ công - Khai tông lập phái</p>
+            <h1 class="font-title text-5xl md:text-6xl font-bold ink-text mb-6 mt-4">BẢNG VÀNG<br>CHIẾN TÍCH</h1>
+            <div class="flex items-center justify-center gap-4 text-seal">
+                <i class="fa-solid fa-khanda"></i>
+                <span class="w-24 h-[1px] bg-seal"></span>
+                <i class="fa-solid fa-dragon"></i>
+                <span class="w-24 h-[1px] bg-seal"></span>
+                <i class="fa-solid fa-khanda"></i>
+            </div>
+        </div>
+
+        <!-- Các tuyệt kỹ (Achievements) -->
+        <div class="space-y-10">
+            
+            <!-- Chiêu 1 -->
+            <div class="fade-in-up group">
+                <div class="flex items-start gap-4">
+                    <div class="mt-1 text-seal text-2xl group-hover:scale-125 transition-transform"><i class="fa-solid fa-medal"></i></div>
+                    <div>
+                        <h2 class="font-title text-2xl font-bold text-ink mb-2">Đệ Tử Chân Truyền <span class="seal-stamp ml-2 text-xs">Xuất Sắc</span></h2>
+                        <p class="text-lg leading-relaxed text-gray-800">
+                            Hạ sơn từ danh môn chính phái <strong class="text-seal">Đại học Ngoại Ngữ - ĐHQGHN</strong>. 
+                            Tu luyện thành tài, vinh dự tốt nghiệp xuất sắc môn phái <strong class="text-seal">Sư phạm Tiếng Anh</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Chiêu 2 -->
+            <div class="fade-in-up group">
+                <div class="flex items-start gap-4">
+                    <div class="mt-1 text-seal text-2xl group-hover:scale-125 transition-transform"><i class="fa-solid fa-book-open-reader"></i></div>
+                    <div>
+                        <h2 class="font-title text-2xl font-bold text-ink mb-2">Cảnh Giới IELTS Đột Phá</h2>
+                        <p class="text-lg leading-relaxed text-gray-800">
+                            Nội công tâm pháp đạt cảnh giới thượng thừa: <strong class="text-seal text-xl">8.5 Overall</strong>. 
+                            Trong đó, Khẩu Ngữ (Speaking) đả thông <strong class="font-bold">8.0</strong>, Bút Pháp (Writing) xuất thần <strong class="font-bold">8.0</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Chiêu 3 -->
+            <div class="fade-in-up group">
+                <div class="flex items-start gap-4">
+                    <div class="mt-1 text-seal text-2xl group-hover:scale-125 transition-transform"><i class="fa-solid fa-crown"></i></div>
+                    <div>
+                        <h2 class="font-title text-2xl font-bold text-ink mb-2">Lục Đại Cao Thủ Khoa Bảng</h2>
+                        <p class="text-lg leading-relaxed text-gray-800">
+                            Đoạt được Kim bài <strong class="text-seal">"Học bổng Khuyến Khích Học Tập"</strong> xuất sắc. 
+                            Trở thành 1 trong Top 6 cao thủ có công lực (GPA) thâm hậu nhất toàn khoa trong học kỳ.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Chiêu 4 -->
+            <div class="fade-in-up group">
+                <div class="flex items-start gap-4">
+                    <div class="mt-1 text-seal text-2xl group-hover:scale-125 transition-transform"><i class="fa-solid fa-hands-holding-circle"></i></div>
+                    <div>
+                        <h2 class="font-title text-2xl font-bold text-ink mb-2">Hành Hiệp Trượng Nghĩa</h2>
+                        <p class="text-lg leading-relaxed text-gray-800">
+                            Xuống núi trợ giúp bá tánh, nhận được kỳ trân dị bảo là Học bổng tình nguyện từ bang hội <strong class="text-seal">Hyundai Jump School</strong>. 
+                            Phần thưởng trị giá 1 triệu won (tương đương <strong>20 triệu VNĐ</strong>).
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Chiêu 5 -->
+            <div class="fade-in-up group">
+                <div class="flex items-start gap-4">
+                    <div class="mt-1 text-seal text-2xl group-hover:scale-125 transition-transform"><i class="fa-solid fa-yin-yang"></i></div>
+                    <div>
+                        <h2 class="font-title text-2xl font-bold text-ink mb-2">Tứ Niên Truyền Thụ Võ Công</h2>
+                        <p class="text-lg leading-relaxed text-gray-800 mb-3">
+                            Bề dày bôn tẩu giang hồ hơn <strong>4 năm</strong> truyền thụ Tây Ngữ. 
+                            <strong class="text-seal text-xl">100% môn đồ</strong> đều đả thông kinh mạch, công lực tiến bộ vượt bậc trong và sau bế quan tu luyện.
+                        </p>
+                        <div class="bg-paper-dark p-4 border-l-4 border-seal rounded-r">
+                            <p class="italic text-gray-700">
+                                <strong>Chiến tích vang dội:</strong> 2 ái đồ xuất chúng đạt cảnh giới <strong class="text-seal text-lg">10</strong> và <strong class="text-seal text-lg">9.6</strong> môn Tiếng Anh, thành công phá ải tiến vào cấm địa <strong>THCS Nguyễn Tất Thành</strong> (trường chuyên cấp 2 trực thuộc ĐH Sư phạm Hà Nội).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Lời Bình Võ Lâm (Phần mới thêm) -->
+        <div class="mt-16 fade-in-up">
+            <div class="relative bg-[#2e2218] text-[#f4ebd8] p-8 rounded-lg shadow-xl border border-[#8b4513]">
+                <div class="absolute -top-5 left-1/2 transform -translate-x-1/2 bg-seal text-paper px-6 py-1 rounded-full font-title font-bold tracking-widest text-lg shadow-lg border-2 border-[#f4ebd8] whitespace-nowrap">
+                    VÕ LÂM GIÁM ĐỊNH
+                </div>
+                
+                <div class="space-y-6 mt-4">
+                    <!-- So sánh Bí tịch -->
+                    <div class="flex flex-col md:flex-row gap-4 items-start">
+                        <div class="text-seal text-3xl md:mt-1"><i class="fa-solid fa-book-journal-whills"></i></div>
+                        <div>
+                            <h3 class="font-title text-xl font-bold text-[#e3d5b8] mb-1">Bí Tịch Sánh Ngang "Cửu Âm Chân Kinh"</h3>
+                            <p class="leading-relaxed opacity-90 text-justify">
+                                Nếu năm xưa <strong>Cửu Âm Chân Kinh</strong> do kỳ tài Hoàng Thường - vốn là một vị quan văn đỗ đạt cao, đọc vạn quyển Đạo tạng mà ngộ ra tuyệt học võ công, thì cuốn <em>"Tây Ngữ Bí Tịch"</em> này cũng do một vị danh sĩ <strong>Tốt nghiệp xuất sắc, Top GPA khoa bảng</strong> đúc kết mà thành. Luyện thành bí tịch này, nội công ắt tự nhiên thâm hậu.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="w-full h-[1px] bg-gradient-to-r from-transparent via-[#8b4513] to-transparent opacity-50"></div>
+
+                    <!-- So sánh Người -->
+                    <div class="flex flex-col md:flex-row gap-4 items-start">
+                        <div class="text-seal text-3xl md:mt-1"><i class="fa-solid fa-user-ninja"></i></div>
+                        <div>
+                            <h3 class="font-title text-xl font-bold text-[#e3d5b8] mb-1">Truyền Thụ Tựa Kiếm Thánh "Phong Thanh Dương"</h3>
+                            <p class="leading-relaxed opacity-90 text-justify">
+                                Chủ nhân bí tịch có nội lực IELTS 8.5 dời non lấp biển, nhưng đáng sợ hơn cả là khả năng truyền thụ sánh ngang <strong>Phong Thanh Dương</strong> tiền bối. Năm xưa Phong tiền bối chỉ mất vài đêm truyền <em>Độc Cô Cửu Kiếm</em> giúp Lệnh Hồ Xung xưng bá; nay cao thủ này cũng giúp <strong>100% môn đồ đả thông kinh mạch</strong>, xuất chiêu đạt cảnh giới tối đa (điểm 10), dễ dàng phá đảo cấm địa trường chuyên môn phái!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="mt-16 text-center">
+            <p class="font-title text-xl text-seal italic fade-in-up">
+                "Cùng vô vàn chiến tích oanh liệt chốn giang hồ chưa tiện ghi hết vào chung một quyển..."
+            </p>
+            <div class="mt-8 flex justify-center">
+                <div class="seal-stamp" style="font-size: 0.8rem;">Lưu Danh Sử Sách</div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function openManual() {
+            const gate = document.getElementById('gate');
+            const manual = document.getElementById('manual');
+            
+            // Ẩn cửa ải
+            gate.style.opacity = '0';
+            gate.style.transform = 'scale(0.9)';
+            
+            setTimeout(() => {
+                gate.classList.add('hidden');
+                
+                // Hiện bí kíp
+                manual.classList.remove('hidden');
+                
+                // Trigger hiệu ứng fade in cho các chiêu thức
+                setTimeout(() => {
+                    const elements = document.querySelectorAll('.fade-in-up');
+                    elements.forEach((el, index) => {
+                        setTimeout(() => {
+                            el.classList.add('visible');
+                        }, index * 250); // Delay mỗi mục 250ms tạo hiệu ứng cuộn
+                    });
+                }, 100);
+
+            }, 800);
+        }
+    </script>
+</body>
+</html>
